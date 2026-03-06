@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 0704525f04505d0b080b0a7040770c48174e4d2c7d792469297b1e65b5e56c6e
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 0552025003535c08545b5c7046770612154f4c2e7e7c72327e7c4c30e7e26568
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5a0603530101595d550a0a7712775c444e4f402c7878233128791867bae3646f
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 5a09025603575d09580b082111770747174f482b282c24637a7e1963bbe5616d
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 01550751060150580b5f5c2615770947444f4f292e7922342e7a4a60b7e4303b
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 5a5457000156580e085d5e7613770a154516417a7d2d25637d701960e1b1326b
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5703500752500a5a5e5f0f7547775e4112161e7b757073367a2b1864b6b73068
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 560952045d005b5d5b575f7348700944154f402e2e2c73612c711b31b2e66d3b
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 5654060501575f0a0e560e241625074442154c7d2a7071332c704961b4b06460
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
+      flags: 0
+    UnityEditor.ShaderGraph.Blackboard:
+      value: 18135939215a0a5004000b0e15254b524c030a3f2964643d120d1230e9e93a3fd6e826abbd2e2d293c4ead313b08042de6030a0afa240c0d020be94c4baf5e435d8715fa32c70d15d11612dacc11fee5d3c5d1fe9ab1b0968d8cf3a1a7a3baa1a7a3f2a2fafdaf8ce8a2c182a6d8c2869bd1f5dc8e9c989ee29c819ffcca90898d86d598899ac5
+      flags: 0
+    UnityEditor.ShaderGraph.FloatingWindowsLayout2:
+      value: 181344140043005e1a220d3b1f364b524c0c5a27130c293326201334cee5322ca0bd30e8eb293a707b0fd0180b3d0a36fc0d3d04e649500d1002ee0b5dbd1d2c27c00ad113cb1e10e41f1addc80993b987839ab98bb8b5808c8bf7a2a3a0bda9a7a7e9b9a797d4cfb8a6e4bea1d6c6c8eeccb1d7c9d28b9ded839f80ed8081828b8fdd8e8bdf89898cc1e2809da3aebe96e3fe8dd7bddbf1ccccc9fc33e0fc33373531e2e4eaeed1efec21c16b32ded92023c82f21dcd9d4dec22eddc3dfc9d817878486
+      flags: 0
+    UnityEditor.ShaderGraph.InspectorWindow:
+      value: 18135939215a0a5004000b0e15254b524c1119263f2d6a722016393ce1eb3d36e5d339f9a5602b2e2c07a37e0901373ae01e0008f707250d171df81a53a5495d42964b96499a4f4a9a4e4a99984a88af97dbebc2d7f9eec2d1d1b4f3f8dfe8fee6f4b1b9f0fcad8ef9fcade2fe909e9c9998ef959e938585b7ede2daa4d69089c2949d9483d4808897def3def1c1f5fdcbf9f6cec4f7cee7df87dee832e4fa2e35343be9e8ebe3d0e8e138da266d99
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 5
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1
